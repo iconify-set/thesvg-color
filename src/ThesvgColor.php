@@ -625,6 +625,12 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amul-info */
     case AmulInfo = 'thesvg-color:amul-info';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amux-ai-dark */
+    case AmuxAiDark = 'thesvg-color:amux-ai-dark';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amux-ai-light */
+    case AmuxAiLight = 'thesvg-color:amux-ai-light';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ana */
     case Ana = 'thesvg-color:ana';
 
