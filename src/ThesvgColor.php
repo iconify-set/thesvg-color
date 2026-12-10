@@ -91,6 +91,9 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:a-frame */
     case AFrame = 'thesvg-color:a-frame';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:a11y-project */
+    case A11yProject = 'thesvg-color:a11y-project';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:aarch64 */
     case Aarch64 = 'thesvg-color:aarch64';
 
@@ -1515,6 +1518,9 @@ enum ThesvgColor: string
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:bbva */
     case Bbva = 'thesvg-color:bbva';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:be-my-eyes */
+    case BeMyEyes = 'thesvg-color:be-my-eyes';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:beacon */
     case Beacon = 'thesvg-color:beacon';
@@ -4321,6 +4327,9 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:evidence-dev */
     case EvidenceDev = 'thesvg-color:evidence-dev';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:evinced */
+    case Evinced = 'thesvg-color:evinced';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:evoto */
     case Evoto = 'thesvg-color:evoto';
 
@@ -6441,6 +6450,9 @@ enum ThesvgColor: string
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ideogram */
     case Ideogram = 'thesvg-color:ideogram';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:idira */
+    case Idira = 'thesvg-color:idira';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ie10 */
     case Ie10 = 'thesvg-color:ie10';
@@ -10401,6 +10413,9 @@ enum ThesvgColor: string
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:p5dotjs */
     case P5dotjs = 'thesvg-color:p5dotjs';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:pa11y */
+    case Pa11y = 'thesvg-color:pa11y';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:packagist */
     case Packagist = 'thesvg-color:packagist';
