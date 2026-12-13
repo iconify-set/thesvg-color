@@ -409,6 +409,9 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:aircall */
     case Aircall = 'thesvg-color:aircall';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:airchat */
+    case Airchat = 'thesvg-color:airchat';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:airplay-audio */
     case AirplayAudio = 'thesvg-color:airplay-audio';
 
@@ -1110,6 +1113,9 @@ enum ThesvgColor: string
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:astro-dark */
     case AstroDark = 'thesvg-color:astro-dark';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:astro-engine */
+    case AstroEngine = 'thesvg-color:astro-engine';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:astro-light */
     case AstroLight = 'thesvg-color:astro-light';
@@ -2218,6 +2224,9 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:cathay-pacific */
     case CathayPacific = 'thesvg-color:cathay-pacific';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:catia */
+    case Catia = 'thesvg-color:catia';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:cbc */
     case Cbc = 'thesvg-color:cbc';
 
@@ -2421,6 +2430,9 @@ enum ThesvgColor: string
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:chupa-chups */
     case ChupaChups = 'thesvg-color:chupa-chups';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:cider */
+    case Cider = 'thesvg-color:cider';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:cilium */
     case Cilium = 'thesvg-color:cilium';
@@ -3300,6 +3312,9 @@ enum ThesvgColor: string
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:darty */
     case Darty = 'thesvg-color:darty';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:darwinbox */
+    case Darwinbox = 'thesvg-color:darwinbox';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:das-erste */
     case DasErste = 'thesvg-color:das-erste';
@@ -7966,6 +7981,9 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:llava */
     case Llava = 'thesvg-color:llava';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:lleve-cargas */
+    case LleveCargas = 'thesvg-color:lleve-cargas';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:llvm */
     case Llvm = 'thesvg-color:llvm';
 
@@ -10317,6 +10335,12 @@ enum ThesvgColor: string
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:orcid */
     case Orcid = 'thesvg-color:orcid';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ordertracker-dark */
+    case OrdertrackerDark = 'thesvg-color:ordertracker-dark';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ordertracker-light */
+    case OrdertrackerLight = 'thesvg-color:ordertracker-light';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:org */
     case Org = 'thesvg-color:org';
