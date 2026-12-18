@@ -15,6 +15,8 @@ composer require iconify-set/thesvg-color
 
 ## Usage
 
+This package ties in seamlessly with the [Laravel Iconify API](https://github.com/abetwothree/laravel-iconify-api) for rendering icons in a Laravel application. However, this package also works standalone for your personal use as needed.
+
 Each icon is a case of the string-backed `IconifySet\ThesvgColor` enum. The case value is the full Iconify icon name.
 
 ```php
@@ -47,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `thesvg-color` |
-| Icons | 5,413 |
+| Icons | 5,414 |
 | Deprecated icons | 8 (hidden by Iconify, still rendered) |
 | Author | [thesvg.org](https://github.com/glincker/thesvg) |
 | License | [MIT](https://github.com/glincker/thesvg/blob/main/LICENSE) (`MIT`) |

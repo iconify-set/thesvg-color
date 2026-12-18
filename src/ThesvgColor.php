@@ -5260,6 +5260,9 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:git-for-windows */
     case GitForWindows = 'thesvg-color:git-for-windows';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:git-incognito */
+    case GitIncognito = 'thesvg-color:git-incognito';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:git-lfs */
     case GitLfs = 'thesvg-color:git-lfs';
 
