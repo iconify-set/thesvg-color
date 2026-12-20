@@ -6496,6 +6496,15 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ideogram */
     case Ideogram = 'thesvg-color:ideogram';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ideogram-dark */
+    case IdeogramDark = 'thesvg-color:ideogram-dark';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ideogram-legacy */
+    case IdeogramLegacy = 'thesvg-color:ideogram-legacy';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ideogram-light */
+    case IdeogramLight = 'thesvg-color:ideogram-light';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:idira */
     case Idira = 'thesvg-color:idira';
 
@@ -13711,6 +13720,12 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:sure */
     case Sure = 'thesvg-color:sure';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:surething-dark */
+    case SurethingDark = 'thesvg-color:surething-dark';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:surething-light */
+    case SurethingLight = 'thesvg-color:surething-light';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:surfshark */
     case Surfshark = 'thesvg-color:surfshark';
 
@@ -15936,6 +15951,12 @@ enum ThesvgColor: string
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:xbox */
     case Xbox = 'thesvg-color:xbox';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:xcircle-dark */
+    case XcircleDark = 'thesvg-color:xcircle-dark';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:xcircle-light */
+    case XcircleLight = 'thesvg-color:xcircle-light';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:xcode */
     case Xcode = 'thesvg-color:xcode';
