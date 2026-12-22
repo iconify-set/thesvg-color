@@ -541,6 +541,12 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:alltrails */
     case Alltrails = 'thesvg-color:alltrails';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ally-bank-dark */
+    case AllyBankDark = 'thesvg-color:ally-bank-dark';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:ally-bank-light */
+    case AllyBankLight = 'thesvg-color:ally-bank-light';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:almalinux */
     case Almalinux = 'thesvg-color:almalinux';
 
@@ -580,11 +586,26 @@ enum ThesvgColor: string
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amazon */
     case Amazon = 'thesvg-color:amazon';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amazon-dark */
+    case AmazonDark = 'thesvg-color:amazon-dark';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amazon-fire-tv */
     case AmazonFireTv = 'thesvg-color:amazon-fire-tv';
 
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amazon-icon */
+    case AmazonIcon = 'thesvg-color:amazon-icon';
+
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amazon-kindle */
     case AmazonKindle = 'thesvg-color:amazon-kindle';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amazon-kindle-dark */
+    case AmazonKindleDark = 'thesvg-color:amazon-kindle-dark';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amazon-kindle-light */
+    case AmazonKindleLight = 'thesvg-color:amazon-kindle-light';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amazon-light */
+    case AmazonLight = 'thesvg-color:amazon-light';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:amazon-music */
     case AmazonMusic = 'thesvg-color:amazon-music';
@@ -6906,6 +6927,9 @@ enum ThesvgColor: string
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:jaguar-legacy-light */
     case JaguarLegacyLight = 'thesvg-color:jaguar-legacy-light';
+
+    /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:jaldilo */
+    case Jaldilo = 'thesvg-color:jaldilo';
 
     /** @see https://icones.js.org/collection/thesvg-color?icon=thesvg-color:jameson */
     case Jameson = 'thesvg-color:jameson';
